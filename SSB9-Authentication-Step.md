@@ -1,6 +1,6 @@
 # **SSB9 Tech Stack: Step 1 - User Authentication**
 
-[Back to SSB9 Tech Stack Overview](ssb9_techstack_steps.md)
+[Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
 
 ## **1.1 Overview**
 Ellucian **Self-Service Banner 9 (SSB9)** uses **Single Sign-On (SSO)** authentication to manage user access. The authentication flow ensures **secure login and seamless access** across the platform.
@@ -66,6 +66,6 @@ SSB9 authentication ensures **secure, role-based access** to the system using in
 -----
 ### **Next Step:** [Go to SSB9 Backend API Step](ssb9_techstack_backend_step.md)
 
-### **Back:** [Back to SSB9 Tech Stack Overview](ssb9_techstack_steps.md)
+### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
 -----
 
