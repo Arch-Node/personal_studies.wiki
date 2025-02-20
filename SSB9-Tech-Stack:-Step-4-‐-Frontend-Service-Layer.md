@@ -141,7 +141,7 @@ User → Browser (Angular/React) → API Call to Backend → JSON Response → D
 The **Ellucian SSB9 Frontend Service Layer** leverages modern **JavaScript frameworks** like **Angular** and **React** to provide a **responsive, efficient, and scalable** user interface. By integrating **REST API calls, component-based architecture, UI theming, authentication handling, and robust error management**, SSB9 ensures a **seamless and dynamic** experience for users. The **adoption of the Ellucian Design System (EDS)** further enhances UI/UX consistency across applications. Future improvements may focus on **performance optimizations** and **introducing additional React-based components** to enhance maintainability and modularity.
 
 -----
-### **Next Step:** [Go to SSB9 UI Rendering Step](ssb9_techstack_ui_step.md)
+### **Next Step:** [Go to SSB9 UI Rendering Step](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-Step-5-%E2%80%90-HTML-Rendering-and-User-Interface)
 
 ### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 -----
