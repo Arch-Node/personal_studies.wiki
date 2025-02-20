@@ -27,7 +27,9 @@ Step 5: HTML Rendering and User Interface
 This step covers how HTML, CSS, and JavaScript components come together to provide a responsive and accessible user interface with modern web design principles.
 
 System Flow
+```
 User → Authentication (SSO) → API Gateway → Middleware (Tomcat/WebLogic) → Backend Microservices → Database → Frontend UI
+```
 This flow ensures secure access, efficient data processing, and seamless user interaction within the SSB9 platform.
 
 Conclusion
