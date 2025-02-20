@@ -1,4 +1,4 @@
-[Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
+[Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 
 ## **2.1 Overview**
 The backend of **Ellucian Self-Service Banner 9 (SSB9)** is built on **Java-based microservices** that provide **data processing, business logic, and API endpoints** for the frontend.
@@ -76,8 +76,8 @@ User → Frontend (Angular/React) → API Call → API Gateway → Microservices
 The backend in **SSB9** ensures **secure, efficient, and scalable** communication between the frontend and database. It is responsible for **processing business logic, retrieving/storing data, and securely exposing API endpoints** for seamless user interaction.
 
 -----
-### **Next Step:** [Go to SSB9 Middleware Step](ssb9_techstack_middleware_step.md)
+### **Next Step:** [Go to SSB9 Middleware Step](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-Step-3-%E2%80%90-Middleware-(Tomcat-or-WebLogic))
 
-### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
+### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 -----
 
