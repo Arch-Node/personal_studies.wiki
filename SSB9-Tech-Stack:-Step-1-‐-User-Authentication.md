@@ -1,5 +1,3 @@
-# **SSB9 Tech Stack: Step 1 - User Authentication**
-
 [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
 
 ## **1.1 Overview**
