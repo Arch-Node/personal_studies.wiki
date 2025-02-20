@@ -1,4 +1,4 @@
-[Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
+[Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 
 ## **1.1 Overview**
 Ellucian **Self-Service Banner 9 (SSB9)** uses **Single Sign-On (SSO)** authentication to manage user access. The authentication flow ensures **secure login and seamless access** across the platform.
@@ -62,8 +62,8 @@ User → Authentication Provider (CAS/SAML/OAuth2) → Token Issued → Role Val
 SSB9 authentication ensures **secure, role-based access** to the system using industry-standard **SSO protocols**. The process integrates seamlessly with the **frontend and backend**, enabling a secure and efficient user experience.
 
 -----
-### **Next Step:** [Go to SSB9 Backend API Step](ssb9_techstack_backend_step.md)
+### **Next Step:** [Go to SSB9 Backend API Step](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-Step-2-%E2%80%90-Backend-Application-(Java%E2%80%90based-REST-APIs))
 
-### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/Ellucian-Banner-%E2%80%90-ssb9-tech-stack-overview)
+### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 -----
 
