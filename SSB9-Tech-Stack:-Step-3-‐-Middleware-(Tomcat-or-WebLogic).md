@@ -128,7 +128,7 @@ Frontend (Angular/React) → Middleware (Tomcat/WebLogic) → API Gateway (Sprin
 The middleware layer in SSB9 is a critical component that ensures **secure, scalable, and efficient** communication between the frontend and backend services. By handling **authentication, request routing, load balancing, caching, logging, and failover mechanisms**, it optimizes the performance and reliability of the system. Universities leveraging **Tomcat, WebLogic, Spring Security, and NGINX** can effectively manage API interactions, maintain data security, and enhance system resilience.
 
 -----
-### **Next Step:** [Go to SSB9 Frontend Step](ssb9_techstack_frontend_step.md)
+### **Next Step:** [Go to SSB9 Frontend Step](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-Step-4-%E2%80%90-Frontend-Service-Layer)
 
 ### **Back:** [Back to SSB9 Tech Stack Overview](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Tech-Stack:-High%E2%80%90Level-Overview)
 -----
