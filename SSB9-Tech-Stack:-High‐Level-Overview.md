@@ -36,4 +36,4 @@ Conclusion
 The Ellucian SSB9 tech stack is designed for scalability, security, and seamless integration across institutional systems. By leveraging SSO authentication, Java-based backend services, middleware for routing, and a modern frontend framework, SSB9 delivers a robust and user-friendly self-service platform for students, faculty, and administrators.
 
 Troubleshooting:
-[SSB9 data display issue](https://file+.vscode-resource.vscode-cdn.net/c%3A/software/ssb_repos/ssb9_student_war_file_deploy/ssb9_techstack_display_issue_troubleshooting.md)
+[SSB9 data display issue](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Troubleshooting-Guide:-Data-Not-Displaying-Properly)
