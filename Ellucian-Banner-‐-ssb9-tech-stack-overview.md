@@ -3,7 +3,7 @@ Introduction
 Ellucian Self-Service Banner 9 (SSB9) is a modernized web-based platform designed to streamline student and faculty interactions with institutional systems. It facilitates course registration, advising, financial services, and academic records management through an intuitive, self-service interface. The following sections provide an overview of the technology stack powering SSB9.
 
 Step 1: User Authentication
-[Go to SSB9 Authentication Step](https://file+.vscode-resource.vscode-cdn.net/c%3A/software/ssb_repos/ssb9_student_war_file_deploy/ssb9_techstack_authentication_step.md)
+[Go to SSB9 Authentication Step](https://github.com/Arch-Node/personal_studies/wiki/SSB9-Authentication-Step)
 
 Ellucian Self-Service Banner 9 (SSB9) uses Single Sign-On (SSO) authentication methods to manage user access securely. Supported protocols include CAS, SAML, OAuth2, and legacy authentication methods.
 
